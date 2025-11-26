@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/flRoot">
+
+
+
+    <ImageView
+        android:id="@+id/ivGif"
+        android:layout_width="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/tarot_home_cat_anim1_wink"
+        app:layout_constraintDimensionRatio="h,750:590"
+        android:layout_height="0dp"/>
+
+
+    <ImageView
+        android:id="@+id/ivLeft"
+        android:layout_width="wrap_content"
+        app:layout_constraintTop_toTopOf="@+id/ivGif"
+        app:layout_constraintStart_toStartOf="@+id/ivGif"
+        app:layout_constraintEnd_toEndOf="@+id/ivGif"
+        android:src="@drawable/tarot_icon_tarot_cards3"
+        app:layout_constraintHorizontal_bias="0.02"
+        app:layout_constraintVertical_bias="0.25"
+        app:layout_constraintBottom_toBottomOf="@+id/ivGif"
+        android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:id="@+id/ivRifht"
+        android:layout_width="wrap_content"
+        app:layout_constraintTop_toTopOf="@+id/ivGif"
+        app:layout_constraintStart_toStartOf="@+id/ivGif"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintVertical_bias="0.63"
+        app:layout_constraintEnd_toEndOf="@+id/ivGif"
+        app:layout_constraintBottom_toBottomOf="@+id/ivGif"
+        android:layout_height="wrap_content"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

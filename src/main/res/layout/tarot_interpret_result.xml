@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0f0f0f">
+
+    <ScrollView
+        android:id="@+id/scrollV"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="110dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="97dp"
+                android:src="@drawable/tarot_star_bg" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/questionTv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginHorizontal="15dp"
+                    android:layout_marginTop="120dp"
+                    android:text="明天可以早起成功吗？"
+                    android:textColor="#FFE19E"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="25dp"
+                    android:orientation="horizontal">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <ImageView
+                            android:id="@+id/image1"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:src="@drawable/tarot_card_flag"
+                            app:layout_constraintDimensionRatio="106:178"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/image1Name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="魔术师"
+                            android:textColor="#D9C197"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image1"
+                            app:layout_constraintStart_toStartOf="@id/image1"
+                            app:layout_constraintTop_toBottomOf="@id/image1" />
+
+                        <TextView
+                            android:id="@+id/image1Plaques"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="正位"
+                            android:textColor="#6B6B6B"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image1"
+                            app:layout_constraintStart_toStartOf="@id/image1"
+                            app:layout_constraintTop_toBottomOf="@id/image1Name" />
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <Space
+                        android:layout_width="10dp"
+                        android:layout_height="0dp" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+
+                        <ImageView
+                            android:id="@+id/image2"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:src="@drawable/tarot_card_flag"
+                            app:layout_constraintDimensionRatio="106:178"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/image2Name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="魔术师"
+                            android:textColor="#D9C197"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image2"
+                            app:layout_constraintStart_toStartOf="@id/image2"
+                            app:layout_constraintTop_toBottomOf="@id/image2" />
+
+                        <TextView
+                            android:id="@+id/image2Plaques"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="正位"
+                            android:textColor="#6B6B6B"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image2"
+                            app:layout_constraintStart_toStartOf="@id/image2"
+                            app:layout_constraintTop_toBottomOf="@id/image2Name" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <Space
+                        android:layout_width="10dp"
+                        android:layout_height="0dp" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+
+                        <ImageView
+                            android:id="@+id/image3"
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:src="@drawable/tarot_card_flag"
+                            app:layout_constraintDimensionRatio="106:178"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/image3Name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="魔术师"
+                            android:textColor="#D9C197"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image3"
+                            app:layout_constraintStart_toStartOf="@id/image3"
+                            app:layout_constraintTop_toBottomOf="@id/image3" />
+
+                        <TextView
+                            android:id="@+id/image3Plaques"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="正位"
+                            android:textColor="#6B6B6B"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            app:layout_constraintEnd_toEndOf="@id/image3"
+                            app:layout_constraintStart_toStartOf="@id/image3"
+                            app:layout_constraintTop_toBottomOf="@id/image3Name" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="34dp"
+                    android:text="塔罗的解答："
+                    android:textColor="#FFFDF7"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/interpret"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="20dp"
+                    android:layout_marginTop="15dp"
+                    android:lineSpacingExtra="8dp"
+                    android:textColor="#787777"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    tools:text="根据你的问题，我听到宇宙传来的回应，你所坚持的信念，将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十将为你抵达成功的坚实正位权杖十：这张牌通常代表着责任和负担。它可能意味着你正在承担很多责任，或者你正在努力完成一些任务。在感情方面，这可能表示你在等待一个能够与你共同承担生活责任的人，或者你在寻找一个愿意与你共同努力，共同面对生活挑战的伴侣..." />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/back"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/tarot_tarot_arrow_back_appbar" />
+
+    <TextView
+        android:id="@+id/tarot"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginBottom="30dp"
+        android:background="@drawable/tarot_round30_bg32302e"
+        android:gravity="center"
+        android:text="继续占卜"
+        android:textColor="#FFE19E"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</FrameLayout>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/constraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/col_0F0F0E"
+    >
+
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clTarot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/ivHalo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@drawable/tarot_icon_bg_star_layer"
+            app:layout_constraintDimensionRatio="h,1615:1614"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+        <ImageView
+            android:id="@+id/ivPlanet"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@drawable/tarot_icon_bg_star_light"
+            app:layout_constraintDimensionRatio="h,1638:2004"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+
+        <cn.aiyo.fne.tarot.widget.WitchLayout
+            android:id="@+id/wtchLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+
+        <cn.aiyo.fne.tarot.widget.TarotShuffleLayout
+            android:id="@+id/tarotShuffleLayout"
+            android:layout_width="match_parent"
+            app:layout_constraintTop_toBottomOf="@+id/wtchLayout"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_height="0dp"
+
+            />
+
+
+        <cn.aiyo.fne.tarot.widget.TarotDrawCardView
+            android:id="@+id/tarotDrawCardV"
+            android:layout_width="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/wtchLayout"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            />
+
+        <ImageView
+            android:id="@+id/ivLeftBasin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tarot_icon_stone"
+            app:layout_constraintBottom_toBottomOf="@+id/wtchLayout"
+            app:layout_constraintDimensionRatio="h,233:209"
+            app:layout_constraintEnd_toEndOf="@+id/wtchLayout"
+            app:layout_constraintHorizontal_bias="0.05"
+            app:layout_constraintStart_toStartOf="@+id/wtchLayout"
+            app:layout_constraintTop_toTopOf="@+id/wtchLayout"
+            app:layout_constraintVertical_bias="1.2"
+            />
+
+        <ImageView
+            android:id="@+id/ivRightYycandleBasin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tarot_icon_candle_yy"
+            app:layout_constraintBottom_toBottomOf="@+id/wtchLayout"
+            app:layout_constraintDimensionRatio="h,285:467"
+            app:layout_constraintEnd_toEndOf="@+id/wtchLayout"
+            app:layout_constraintHorizontal_bias="0.95"
+            app:layout_constraintStart_toStartOf="@+id/wtchLayout"
+            app:layout_constraintTop_toTopOf="@+id/wtchLayout"
+            app:layout_constraintVertical_bias="1.55"
+            />
+
+        <ImageView
+            android:id="@+id/ivRightYycandleFins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tarot_icon_feather"
+            app:layout_constraintBottom_toBottomOf="@+id/wtchLayout"
+            app:layout_constraintDimensionRatio="h,333:168"
+            app:layout_constraintEnd_toEndOf="@+id/wtchLayout"
+            app:layout_constraintHorizontal_bias="1.05"
+            app:layout_constraintStart_toStartOf="@+id/wtchLayout"
+            app:layout_constraintTop_toTopOf="@+id/wtchLayout"
+            app:layout_constraintVertical_bias="1.25"
+            />
+
+        <ImageView
+            android:id="@+id/ivRightcandleFins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tarot_icon_candle"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/wtchLayout"
+            app:layout_constraintDimensionRatio="h,285:314"
+            app:layout_constraintEnd_toEndOf="@+id/wtchLayout"
+            app:layout_constraintHorizontal_bias="0.95"
+            app:layout_constraintStart_toStartOf="@+id/wtchLayout"
+            app:layout_constraintTop_toTopOf="@+id/wtchLayout"
+            app:layout_constraintVertical_bias="1.1"
+            />
+        <!--用于翻牌的view-->
+        <View
+            android:id="@+id/maskedView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:clickable="true"
+            android:background="@color/col_701B1B1"
+            />
+        <FrameLayout
+            android:id="@+id/cardFlop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            >
+
+            <ImageView
+                android:id="@+id/cardFlopBack"
+                android:layout_width="85dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center_horizontal"
+                android:rotationY="180"
+                android:visibility="gone"
+                />
+
+            <ImageView
+                android:id="@+id/cardFlopFront"
+                android:layout_width="85dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@drawable/tarot_card_flag"
+                />
+
+            <TextView
+                android:id="@+id/tvCardName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="160dp"
+                android:rotationY="180"
+                android:text=""
+                android:textColor="@color/col_FFE6AF"
+                android:textSize="8sp"
+                android:textStyle="bold"
+                android:visibility="invisible"
+                />
+        </FrameLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ImageView
+        android:id="@+id/ivFin"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="15dp"
+        android:src="@drawable/tarot_icon_history_fj"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

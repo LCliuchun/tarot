@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_32302E"
+    android:clipChildren="false"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <cn.aiyo.fne.tarot.widget.CircleCardLayout
+        android:id="@+id/circleCardLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <TextView
+        android:id="@+id/tipTv"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:textColor="#ffe6af"
+        android:gravity="center"
+        android:textSize="12dp"
+        android:textStyle="bold"
+        android:background="@drawable/sh_tarot_tip_bg"
+        app:layout_constraintBottom_toTopOf="@+id/circleCardLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="左右滑动，根据你的直觉选择"/>
+
+    <LinearLayout
+        android:id="@+id/lookReadingRootLayout"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:gravity="center"
+        android:background="#3c3a38"
+        android:orientation="vertical">
+        <LinearLayout
+            android:id="@+id/lookReading"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:orientation="vertical"
+            android:background="@drawable/tarot_sh_look_reading_bg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="查看解读"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textColor="#ffe19e"
+                android:drawablePadding="10dp"
+                android:drawableLeft="@drawable/tarot_icon_advertisement_play" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="*完成激励视频广告查看解读报告"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="10dp"
+                android:textColor="#676461"
+                android:drawablePadding="10dp"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/repeatTestTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:padding="5dp"
+            android:text="再测一次"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12dp"
+            android:textColor="#C5C4C4"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/cardRv"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="38dp"
+        android:clipChildren="false"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:spanCount="3"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/tipTv"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

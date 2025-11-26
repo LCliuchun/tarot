@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/tvContent"
+        android:layout_width="wrap_content"
+        android:text="我能悄悄的心里骂人吗"
+        android:textColor="@color/col_A9A6A1"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:gravity="center"
+        android:layout_marginStart="3dp"
+        android:layout_marginEnd="3dp"
+        android:textSize="12dp"
+        android:paddingBottom="3dp"
+        android:background="@drawable/tarot_adapter_bg_from_item_353230"
+        android:layout_height="27dp"/>
+
+
+
+
+</LinearLayout>
